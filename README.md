@@ -22,6 +22,10 @@ Windows may say "Windows protected your PC" because the app is new and not signe
 - Goals, viewer and follower counters, and a list of the latest events
 - Ten animated looks for your scenes, alerts and goals, with your own mascot if you like
 - Banners for the game and the music you are playing
+- A music player for songs and whole folders, with a card that shows the song in your picture
+- Clean microphone sound: background noise removed, voice level evened out, with a mic test
+- Camera settings in the app: brightness, exposure, focus and zoom
+- Undo and redo
 - Instant replay and separate audio tracks
 - Ready-made scenes and a guided tour by Squiximutation
 
@@ -53,7 +57,9 @@ The character listens to your microphone. It can follow your mouse and notice th
 
 ## Something went wrong?
 
-In the app, open **Settings > About > Report a problem**. It saves a text file to your desktop with your stream keys left out. Look it over, then attach it to a [new issue](https://github.com/Deejay-K/torabun-studio/issues).
+Press **F7** in the app. It copies a short report: your PC, how the app is doing, how many frames were lost and why. Open a [new issue](https://github.com/Deejay-K/torabun-studio/issues/new), say what happened and paste it with Ctrl+V. Your stream keys, name and folders are not in it.
+
+For a crash or something hard to explain, there is a longer report under **Settings > About > Report a problem**. It saves a text file to your desktop with your stream keys left out. Look it over, then attach it to a [new issue](https://github.com/Deejay-K/torabun-studio/issues).
 
 ---
 
