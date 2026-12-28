@@ -17,7 +17,17 @@ Windows may say "Windows protected your PC" because the app is new and not signe
 - Ends your YouTube broadcast for real when you stop, once YouTube is connected
 - A wide and a vertical 9:16 video from one recording
 - Ready-made alerts with animated mascots for follows, subs, gifted subs, members, bits, Super Chats and raids. Change the text, picture, sound and colors of each one
+- Face tracking: your webcam moves your character. Everything stays on your PC
+- 21 ready-made 3D characters, most of them with your own colors
 - A VTuber and PNGtuber character maker, with no other app needed: build one from parts, use your own pictures, rig a puppet with moving arms, or load a VRM model
+- 33 ready-made cartoon characters: people, nurses, animals, squids, cryptids and grumpy objects. Their eyes follow your mouse and their hands type on a keyboard
+- Twitch, YouTube and Kick chat inside the app, and as a chat box on your stream
+- Viewers can play along: chat commands, channel points and bits throw tomatoes, change hats and more
+- Tall clips: one button turns the last seconds into a finished 9:16 video
+- A check before you go live: picture, mic, sound, connection and stream keys
+- Import your scenes from OBS
+- Crash-safe recordings, and streams that reconnect by themselves
+- English and French
 - Box shapes and backgrounds for your webcam or character
 - Goals, viewer and follower counters, and a list of the latest events
 - Ten animated looks for your scenes, alerts and goals, with your own mascot if you like
@@ -29,7 +39,7 @@ Windows may say "Windows protected your PC" because the app is new and not signe
 - Instant replay and separate audio tracks
 - Ready-made scenes and a guided tour by Squiximutation
 
-All looks, alerts, characters and mascots are original work by Ashe Foundry™.
+All looks, alerts, cartoon characters and mascots are original work by Ashe Foundry™. The 3D characters are free models by the VRoid Project (CC0) and Polygonal Mind, tuned and mixed for this app.
 
 ## Connecting alerts
 
@@ -37,7 +47,7 @@ All looks, alerts, characters and mascots are original work by Ashe Foundry™.
 | --- | --- | --- |
 | Twitch | Only your channel name | Subs, renewed subs, gifted subs, bits, raids |
 | Twitch | A Twitch sign-in | All of that, plus new followers, follower count, sub count and viewer count |
-| YouTube | The YouTube connection | New subscribers, members, Super Chats, subscriber count and viewer count, up to about a minute late |
+| YouTube | The YouTube connection | New subscribers, members, Super Chats, subscriber count and viewer count. Super Chats and members arrive right away, the numbers about once a minute |
 | Kick, TikTok, Facebook | An alert link from Streamlabs or StreamElements | Add it as a Web page source. You can add those followers to a goal by hand |
 
 YouTube only names subscribers who made their subscriptions public.
@@ -49,11 +59,21 @@ In **Sources**, press **+**, then **Character (PNGtuber)**.
 | Kind | What it opens |
 | --- | --- |
 | Make one here | Nothing needed. Pick a ready-made character or build your own |
-| My pictures | PNG, GIF or WebP. Mouth shut and mouth open are enough |
+| My pictures | PNG, GIF or WebP. Mouth shut and mouth open are enough, eyes shut and shouting are optional |
 | Puppet | Pictures in layers, PNGTuber Plus files (.save), or a character saved in Torabun Studio (.torabun) |
-| 3D model | VRM files. Live2D models are not supported yet |
+| 3D model | 21 ready-made people and creatures, or your own VRM file. Live2D models are not supported yet |
 
-The character listens to your microphone. It can follow your mouse and notice that you are typing, but never which key.
+The character listens to your microphone. With **Follow my face** it also copies your head, eyes, brows and mouth. The webcam pictures never leave your PC and are never saved. It can follow your mouse and notice that you are typing, but never which key.
+
+**Share** saves a character as one `.torabun` file. To open one, drop it on the window.
+
+## Coming from OBS?
+
+Press **+** next to **Scenes**, then **Import from OBS**. Screens, games, windows, cameras, pictures, videos, text and web pages come along with their places and sizes. Sound devices, volumes, turned sources and the common filters come along too. Plugins do not. Your OBS stays as it is.
+
+## Chat
+
+Open **Chat** on the right side. Twitch needs only your channel name. YouTube needs the YouTube connection. Kick needs your channel name, and sometimes one extra step that the app explains. To show the chat on your stream, add a **Chat box** with **+** in Sources.
 
 ## Something went wrong?
 
@@ -64,4 +84,4 @@ For a crash or something hard to explain, there is a longer report under **Setti
 ---
 
 Made by Ashe Foundry™. Part of Torabun World.
-Video encoding by FFmpeg, under the GPL.
+Video encoding by FFmpeg, under the GPL. Face tracking uses models by Google MediaPipe, under the Apache License 2.0.
