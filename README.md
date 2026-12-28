@@ -13,17 +13,24 @@ Windows may say "Windows protected your PC" because the app is new and not signe
 ## What it does
 
 - Record, stream, or both, with settings made for each
-- Stream to Twitch, YouTube, Kick, TikTok and more at the same time
+- Stream to Twitch, YouTube, Kick, TikTok, Instagram and more at the same time. Each platform gets the picture that fits: wide or tall
 - Ends your YouTube broadcast for real when you stop, once YouTube is connected
 - A wide and a vertical 9:16 video from one recording
 - Ready-made alerts with animated mascots for follows, subs, gifted subs, members, bits, Super Chats and raids. Change the text, picture, sound and colors of each one
 - Face tracking: your webcam moves your character. Everything stays on your PC
 - 21 ready-made 3D characters, most of them with your own colors
 - A VTuber and PNGtuber character maker, with no other app needed: build one from parts, use your own pictures, rig a puppet with moving arms, or load a VRM model
-- 33 ready-made cartoon characters: people, nurses, animals, squids, cryptids and grumpy objects. Their eyes follow your mouse and their hands type on a keyboard
+- 33 ready-made cartoon characters: people, nurses, animals, squids, cryptids and grumpy objects. Their eyes follow your mouse and their hands press the keys you press
 - Twitch, YouTube and Kick chat inside the app, and as a chat box on your stream
 - Viewers can play along: chat commands, channel points and bits throw tomatoes, change hats and more
 - Tall clips: one button turns the last seconds into a finished 9:16 video
+- 3D characters that sit at a desk: one hand presses the keys you press, the other holds the mouse and moves with yours
+- An overlay maker for social media and links: 34 logos, nine looks, and a picture show for sponsors
+- Anything can come and go by itself, so your screen stays free
+- Frames, safe areas, rulers and guide lines, and one click to put a source in the right place
+- Effects, scene changes for every look, and a camera background that is blurred or gone without a green screen
+- Studio mode, groups, a page with all scenes, and a window with only the finished picture
+- Scenes that change by themselves, and your phone as a remote
 - A check before you go live: picture, mic, sound, connection and stream keys
 - Import your scenes from OBS
 - Crash-safe recordings, and streams that reconnect by themselves
@@ -39,7 +46,7 @@ Windows may say "Windows protected your PC" because the app is new and not signe
 - Instant replay and separate audio tracks
 - Ready-made scenes and a guided tour by Squiximutation
 
-All looks, alerts, cartoon characters and mascots are original work by Ashe Foundry™. The 3D characters are free models by the VRoid Project (CC0) and Polygonal Mind, tuned and mixed for this app.
+All looks, alerts, overlays, cartoon characters, mascots and the 3D desk are original work by Ashe Foundry™. The social media logos belong to their owners and are there so you can link to your own pages. The 3D characters are free models by the VRoid Project (CC0) and Polygonal Mind, tuned and mixed for this app.
 
 ## Connecting alerts
 
@@ -63,7 +70,7 @@ In **Sources**, press **+**, then **Character (PNGtuber)**.
 | Puppet | Pictures in layers, PNGTuber Plus files (.save), or a character saved in Torabun Studio (.torabun) |
 | 3D model | 21 ready-made people and creatures, or your own VRM file. Live2D models are not supported yet |
 
-The character listens to your microphone. With **Follow my face** it also copies your head, eyes, brows and mouth. The webcam pictures never leave your PC and are never saved. It can follow your mouse and notice that you are typing, but never which key.
+The character listens to your microphone. With **Follow my face** it also copies your head, eyes, brows and mouth. The webcam pictures never leave your PC and are never saved. It can follow your mouse, and its hands go to the keys you press. What you type is never kept or sent.
 
 **Share** saves a character as one `.torabun` file. To open one, drop it on the window.
 
@@ -74,6 +81,10 @@ Press **+** next to **Scenes**, then **Import from OBS**. Screens, games, window
 ## Chat
 
 Open **Chat** on the right side. Twitch needs only your channel name. YouTube needs the YouTube connection. Kick needs your channel name, and sometimes one extra step that the app explains. To show the chat on your stream, add a **Chat box** with **+** in Sources.
+
+## Phone remote
+
+Turn it on under **Settings > Phone remote** and scan the code. If the page on your phone stays black or empty, press **Let my phone in** and say yes when Windows asks. Phone and PC must be in the same Wi-Fi, not a guest Wi-Fi, with VPNs turned off.
 
 ## Something went wrong?
 
