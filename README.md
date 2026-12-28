@@ -74,6 +74,14 @@ The character listens to your microphone. With **Follow my face** it also copies
 
 **Share** saves a character as one `.torabun` file. To open one, drop it on the window.
 
+## Your own desk
+
+Give a 3D character a desk with **Sits at a desk**, then open **Desk, keyboard and mouse**. Every part has its own color, and you can put pictures on the mat, the keyboard shell, the mouse, both mouse buttons and the wheel. Drag them into place, zoom, and turn them the way you like.
+
+## Is something slow?
+
+Click the CPU and RAM numbers at the top. The page shows what uses your processor, graphics card and memory, and has buttons that fix the usual causes.
+
 ## Coming from OBS?
 
 Press **+** next to **Scenes**, then **Import from OBS**. Screens, games, windows, cameras, pictures, videos, text and web pages come along with their places and sizes. Sound devices, volumes, turned sources and the common filters come along too. Plugins do not. Your OBS stays as it is.
@@ -84,7 +92,7 @@ Open **Chat** on the right side. Twitch needs only your channel name. YouTube ne
 
 ## Phone remote
 
-Turn it on under **Settings > Phone remote** and scan the code. If the page on your phone stays black or empty, press **Let my phone in** and say yes when Windows asks. Phone and PC must be in the same Wi-Fi, not a guest Wi-Fi, with VPNs turned off.
+Turn it on under **Settings > Phone remote** and scan the code. You get a fluid live picture, scenes, record and stream, faces, gestures and dances, sources, chat, music, and **My deck**: your own buttons with icons and colors. One button can do several things. Sounds, programs, websites and key presses are added on the PC, so the phone can press them but never change them. If the page on your phone stays black or empty, press **Let my phone in** and say yes when Windows asks. Phone and PC must be in the same Wi-Fi, not a guest Wi-Fi, with VPNs turned off.
 
 ## Something went wrong?
 
