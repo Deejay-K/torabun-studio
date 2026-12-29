@@ -94,6 +94,12 @@ Open **Chat** on the right side. Twitch needs only your channel name. YouTube ne
 
 Turn it on under **Settings > Phone remote** and scan the code. You get a fluid live picture, scenes, record and stream, faces, gestures and dances, sources, chat, music, and **My deck**: your own buttons with icons and colors. One button can do several things. Sounds, programs, websites and key presses are added on the PC, so the phone can press them but never change them. If the page on your phone stays black or empty, press **Let my phone in** and say yes when Windows asks. Phone and PC must be in the same Wi-Fi, not a guest Wi-Fi, with VPNs turned off.
 
+## Laptops, heat and power
+
+Recording or streaming a heavy game makes any PC work hard. Torabun Studio starts in a lighter laptop mode on laptops, warns you about the charger, battery and heat it can read, and saves your recording if the battery is almost empty.
+
+It never changes voltage, fans, charging or power limits, and it cannot fix or protect a PC that already has a fault. Not every laptop shares its temperatures with apps. If your PC turns off by itself, stop using it for heavy games and have it checked.
+
 ## Something went wrong?
 
 Press **F7** in the app. It copies a short report: your PC, how the app is doing, how many frames were lost and why. Open a [new issue](https://github.com/Deejay-K/torabun-studio/issues/new), say what happened and paste it with Ctrl+V. Your stream keys, name and folders are not in it.
