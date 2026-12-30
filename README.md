@@ -23,6 +23,10 @@ Windows may say "Windows protected your PC" because the app is new and not signe
 - 33 ready-made cartoon characters: people, nurses, animals, squids, cryptids and grumpy objects. Their eyes follow your mouse and their hands press the keys you press
 - Twitch, YouTube and Kick chat inside the app, and as a chat box on your stream
 - Viewers can play along: chat commands, channel points and bits throw tomatoes, change hats and more
+- A full video editor for your recordings: several tracks, stickers, sounds, transitions, smooth zoom, color looks, automatic captions and best moments, saved wide or tall
+- A chat helper that answers commands, posts messages from time to time and removes spam
+- A summary after every stream, with the top moments ready to cut
+- A panel maker for your Twitch and YouTube page
 - Tall clips: one button turns the last seconds into a finished 9:16 video
 - 3D characters that sit at a desk: one hand presses the keys you press, the other holds the mouse and moves with yours
 - An overlay maker for social media and links: 34 logos, nine looks, and a picture show for sponsors
