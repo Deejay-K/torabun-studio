@@ -109,4 +109,4 @@ For a crash or something hard to explain, there is a longer report under **Setti
 ---
 
 Made by Ashe Foundry™. Part of Torabun World.
-Video encoding by FFmpeg, under the GPL. Face tracking uses models by Google MediaPipe, under the Apache License 2.0.
+Video encoding by FFmpeg, under the GPL. Face tracking uses models by Google MediaPipe, under the Apache License 2.0. Automatic captions use Whisper by OpenAI and whisper.cpp, both under the MIT License.
