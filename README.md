@@ -23,7 +23,7 @@ Windows may say "Windows protected your PC" because the app is new and not signe
 - 33 ready-made cartoon characters: people, nurses, animals, squids, cryptids and grumpy objects. Their eyes follow your mouse and their hands press the keys you press
 - Twitch, YouTube and Kick chat inside the app, and as a chat box on your stream
 - Viewers can play along: chat commands, channel points and bits throw tomatoes, change hats and more
-- A full video editor for your recordings: several tracks, stickers, sounds, transitions, smooth zoom, color looks, automatic captions and best moments, saved wide or tall
+- A full video editor for your recordings: several tracks, stickers, sounds, transitions, smooth zoom, color looks, automatic captions, best moments, your own styles, thumbnails and upload to YouTube, saved wide or tall
 - A chat helper that answers commands, posts messages from time to time and removes spam
 - A summary after every stream, with the top moments ready to cut
 - A panel maker for your Twitch and YouTube page
@@ -45,6 +45,9 @@ Windows may say "Windows protected your PC" because the app is new and not signe
 - Ten animated looks for your scenes, alerts and goals, with your own mascot if you like
 - Banners for the game and the music you are playing
 - A music player for songs and whole folders, with a card that shows the song in your picture
+- Voice styles, a voice changer, echo removal, VST3 effects, and music that gets quieter while you talk
+- A soundboard with keys for every sound
+- Private windows and private text are covered by themselves when you show your whole screen
 - Clean microphone sound: background noise removed, voice level evened out, with a mic test
 - Camera settings in the app: brightness, exposure, focus and zoom
 - Undo and redo
@@ -114,4 +117,4 @@ For a crash or something hard to explain, there is a longer report under **Setti
 ---
 
 Made by Ashe Foundry™. Part of Torabun World.
-Video encoding by FFmpeg, under the GPL. Face tracking uses models by Google MediaPipe, under the Apache License 2.0. Automatic captions use Whisper by OpenAI and whisper.cpp, both under the MIT License.
+Video encoding by FFmpeg, under the GPL. Effects use the VST3 interfaces by Steinberg, under the MIT License. VST is a registered trademark of Steinberg Media Technologies GmbH. Face tracking uses models by Google MediaPipe, under the Apache License 2.0. Automatic captions use Whisper by OpenAI and whisper.cpp, both under the MIT License.
