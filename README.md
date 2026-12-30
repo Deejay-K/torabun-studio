@@ -35,6 +35,7 @@ Windows may say "Windows protected your PC" because the app is new and not signe
 - Effects, scene changes for every look, and a camera background that is blurred or gone without a green screen
 - Studio mode, groups, a page with all scenes, and a window with only the finished picture
 - Scenes that change by themselves, and your phone as a remote
+- Hide everything with one key, and warnings for a muted mic, no sound or a black picture
 - A check before you go live: picture, mic, sound, connection and stream keys
 - Import your scenes from OBS
 - Crash-safe recordings, and streams that reconnect by themselves
