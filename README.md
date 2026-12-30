@@ -98,7 +98,7 @@ Turn it on under **Settings > Phone remote** and scan the code. You get a fluid 
 
 Recording or streaming a heavy game makes any PC work hard. Torabun Studio starts in a lighter laptop mode on laptops, warns you about the charger, battery and heat it can read, and saves your recording if the battery is almost empty.
 
-It never changes voltage, fans, charging or power limits, and it cannot fix or protect a PC that already has a fault. Not every laptop shares its temperatures with apps. If your PC turns off by itself, stop using it for heavy games and have it checked.
+It never changes voltage, fans, charging or power limits, and it cannot fix or protect a PC that already has a fault. Temperatures are at the top of the window while the app is open, but not every laptop shares them with apps. If your PC turns off by itself, stop using it for heavy games and have it checked.
 
 ## Something went wrong?
 
