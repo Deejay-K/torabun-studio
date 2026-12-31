@@ -48,6 +48,8 @@ Windows may say "Windows protected your PC" because the app is new and not signe
 - Voice styles, a voice changer, echo removal, VST3 effects, and music that gets quieter while you talk
 - A soundboard with keys for every sound
 - Private windows and private text are covered by themselves when you show your whole screen
+- Buttons for your Stream Deck
+- Add-ons: scenes, sounds and stickers in one file, to share or to open
 - Clean microphone sound: background noise removed, voice level evened out, with a mic test
 - Camera settings in the app: brightness, exposure, focus and zoom
 - Undo and redo
@@ -117,4 +119,4 @@ For a crash or something hard to explain, there is a longer report under **Setti
 ---
 
 Made by Ashe Foundry™. Part of Torabun World.
-Video encoding by FFmpeg, under the GPL. Effects use the VST3 interfaces by Steinberg, under the MIT License. VST is a registered trademark of Steinberg Media Technologies GmbH. Face tracking uses models by Google MediaPipe, under the Apache License 2.0. Automatic captions use Whisper by OpenAI and whisper.cpp, both under the MIT License.
+Video encoding by FFmpeg, under the GPL. Effects use the VST3 interfaces by Steinberg, under the MIT License. Stream Deck is a trademark of Corsair Memory, Inc. and Elgato is not connected to this app. VST is a registered trademark of Steinberg Media Technologies GmbH. Face tracking uses models by Google MediaPipe, under the Apache License 2.0. Automatic captions use Whisper by OpenAI and whisper.cpp, both under the MIT License.
