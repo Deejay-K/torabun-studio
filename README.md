@@ -20,7 +20,7 @@ Windows may say "Windows protected your PC" because the app is new and not signe
 - Face tracking: your webcam moves your character. Everything stays on your PC
 - 21 ready-made 3D characters, most of them with your own colors
 - A VTuber and PNGtuber character maker, with no other app needed: build one from parts, use your own pictures, rig a puppet with moving arms, or load a VRM model
-- 33 ready-made cartoon characters: people, nurses, animals, squids, cryptids and grumpy objects. Their eyes follow your mouse and their hands press the keys you press
+- 33 ready-made cartoon characters: people, nurses, animals, squids, cryptids and grumpy objects. Their eyes follow your mouse and their hands type when you type
 - Twitch, YouTube and Kick chat inside the app, and as a chat box on your stream
 - Viewers can play along: chat commands, channel points and bits throw tomatoes, change hats and more
 - A full video editor for your recordings: several tracks, stickers, sounds, transitions, smooth zoom, color looks, automatic captions, best moments, your own styles, thumbnails and upload to YouTube, saved wide or tall
@@ -28,7 +28,7 @@ Windows may say "Windows protected your PC" because the app is new and not signe
 - A summary after every stream, with the top moments ready to cut
 - A panel maker for your Twitch and YouTube page
 - Tall clips: one button turns the last seconds into a finished 9:16 video
-- 3D characters that sit at a desk: one hand presses the keys you press, the other holds the mouse and moves with yours
+- 3D characters that sit at a desk: one hand types when you type, the other holds the mouse and moves with yours
 - An overlay maker for social media and links: 34 logos, nine looks, and a picture show for sponsors
 - Anything can come and go by itself, so your screen stays free
 - Frames, safe areas, rulers and guide lines, and one click to put a source in the right place
@@ -82,7 +82,7 @@ In **Sources**, press **+**, then **Character (PNGtuber)**.
 | Puppet | Pictures in layers, PNGTuber Plus files (.save), or a character saved in Torabun Studio (.torabun) |
 | 3D model | 21 ready-made people and creatures, or your own VRM file. Live2D models are not supported yet |
 
-The character listens to your microphone. With **Follow my face** it also copies your head, eyes, brows and mouth. The webcam pictures never leave your PC and are never saved. It can follow your mouse, and its hands go to the keys you press. What you type is never kept or sent.
+The character listens to your microphone. With **Follow my face** it also copies your head, eyes, brows and mouth. The webcam pictures never leave your PC and are never saved. It can follow your mouse, and its hands type when you type, on other keys than yours, so nobody can read along. What you type is never kept or sent.
 
 **Share** saves a character as one `.torabun` file. To open one, drop it on the window.
 
