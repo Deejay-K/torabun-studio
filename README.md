@@ -104,7 +104,7 @@ Open **Chat** on the right side. Twitch needs only your channel name. YouTube ne
 
 ## Phone remote
 
-Turn it on under **Settings > Phone remote** and scan the code. You get a fluid live picture, scenes, record and stream, faces, gestures and dances, sources, chat, music, and **My deck**: your own buttons with icons and colors. One button can do several things. Sounds, programs, websites and key presses are added on the PC, so the phone can press them but never change them. If the page on your phone stays black or empty, press **Let my phone in** and say yes when Windows asks. Phone and PC must be in the same Wi-Fi, not a guest Wi-Fi, with VPNs turned off.
+Press the phone at the top of the app, switch on **My phone may connect** and scan the code. Then press **Connect** on the phone. Until you do, the phone part sleeps. [See what it can do](https://torabun-studio.vercel.app/phone). You get a fluid live picture, scenes, record and stream, faces, gestures and dances, sources, chat, music, and **My deck**: your own buttons with icons and colors. One button can do several things. Sounds, programs, websites and key presses are added on the PC, so the phone can press them but never change them. If the page on your phone stays black or empty, press **Let my phone in** and say yes when Windows asks. Phone and PC must be in the same Wi-Fi, not a guest Wi-Fi, with VPNs turned off.
 
 ## Laptops, heat and power
 
